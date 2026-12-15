@@ -1,16 +1,102 @@
-# React + Vite
+# AURA PRO Wireless – Ficha de producto tecnológico
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Descripción
 
-Currently, two official plugins are available:
+AURA PRO Wireless es una página web de presentación de un producto tecnológico, desarrollada como actividad práctica de diseño y desarrollo de interfaces web.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+El proyecto simula la ficha de producto de una tienda online, utilizando un diseño moderno, minimalista y responsive.
 
-## React Compiler
+El producto presentado son unos auriculares inalámbricos premium, con información sobre sus características, imágenes, precio y opiniones de clientes.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tecnologías utilizadas
 
-## Expanding the ESLint configuration
+- **React:** creación de la interfaz mediante componentes.
+- **Vite:** entorno de desarrollo y construcción del proyecto.
+- **Tailwind CSS:** diseño y maquetación mediante clases de utilidad.
+- **JavaScript:** lógica e interactividad de los componentes.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Funcionalidades
+
+- Cabecera con logotipo y menú de navegación responsive.
+- Menú hamburguesa para dispositivos móviles.
+- Galería de imágenes interactiva con miniaturas.
+- Información del producto: nombre, precio, valoración y descripción.
+- Selector interactivo de colores.
+- Tabla de especificaciones técnicas.
+- Tres tarjetas con opiniones de clientes.
+- Diseño adaptable a móviles, tablets y ordenadores.
+- Efectos hover y transiciones en elementos interactivos.
+
+## Estructura del proyecto
+
+```text
+ficha-producto/
+│
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── Header.jsx
+│   │   ├── Gallery.jsx
+│   │   ├── ProductInfo.jsx
+│   │   ├── Specs.jsx
+│   │   └── Reviews.jsx
+│   │
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## Instalación y ejecución
+
+Para ejecutar el proyecto en local, sigue estos pasos:
+
+1. Clonar el repositorio:
+
+```bash
+git https://github.com/Mar-0601/ficha-producto-tailwind.git
+```
+
+2. Entrar en la carpeta del proyecto:
+
+```bash
+cd ficha-producto
+```
+
+3. Instalar las dependencias:
+
+```bash
+npm install
+```
+
+4. Iniciar el servidor de desarrollo:
+
+```bash
+npm run dev
+```
+
+5. Abrir en el navegador la dirección que proporciona Vite, normalmente `http://localhost:5173/`.
+
+## Componentes principales
+
+- **Header:** cabecera y navegación de la página.
+- **Gallery:** galería interactiva de imágenes del producto.
+- **ProductInfo:** información general y selector de color.
+- **Specs:** tabla de especificaciones técnicas.
+- **Reviews:** opiniones y valoraciones de clientes.
+
+## Diseño responsive
+
+La interfaz se ha desarrollado utilizando las clases responsive de Tailwind CSS para adaptar la distribución y los tamaños de los elementos a diferentes dispositivos:
+
+- Móviles.
+- Tablets.
+- Ordenadores.
+
+## Autoría
+
+Proyecto realizado como actividad práctica del ciclo formativo de Desarrollo de Aplicaciones Web (DAW).
