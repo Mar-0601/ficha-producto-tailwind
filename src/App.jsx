@@ -9,26 +9,34 @@ function App() {
     <>
       <Header />
 
-      <main className="min-h-screen bg-slate-950 p-6 md:p-10">
+      <main className="min-h-screen bg-slate-950 px-4 py-10 sm:px-6 lg:px-10">
+
         <div className="max-w-7xl mx-auto">
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
+          {/* PRODUCTO */}
+          <section
+            id="producto"
+            className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-start"
+          >
             <Gallery />
 
-            <div className="bg-white rounded-2xl p-8">
+            <div className="bg-white rounded-2xl p-6 sm:p-8 lg:p-10 shadow-xl">
               <ProductInfo />
             </div>
-          </div>
+          </section>
 
-          <div className="mt-12">
+          {/* ESPECIFICACIONES */}
+          <section className="mt-16">
             <Specs />
-          </div>
+          </section>
 
-          <div className="mt-12">
+          {/* OPINIONES */}
+          <section className="mt-16">
             <Reviews />
-          </div>
+          </section>
 
         </div>
+
       </main>
     </>
   )

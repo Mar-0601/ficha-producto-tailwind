@@ -25,25 +25,25 @@ function Gallery() {
     <div className="flex flex-col gap-4">
 
       {/* IMAGEN PRINCIPAL */}
-      <div className="bg-gray-100 rounded-2xl p-6 flex items-center justify-center">
-        <img
-          src={imagenSeleccionada.src}
-          alt={imagenSeleccionada.alt}
-          className="w-full h-80 object-contain"
-        />
-      </div>
+      <div className="rounded-2xl overflow-hidden">
+  <img
+    src={imagenSeleccionada.src}
+    alt={imagenSeleccionada.alt}
+    className="w-full h-96 object-cover"
+  />
+</div>
 
       {/* MINIATURAS */}
-      <div className="flex gap-4">
+      <div className="flex gap-3 sm:gap-4 flex-wrap">
         {imagenes.map((imagen) => (
           <button
             key={imagen.id}
             onClick={() => setImagenSeleccionada(imagen)}
             className={`w-24 h-24 rounded-xl overflow-hidden border-2 transition
-              ${imagenSeleccionada.id === imagen.id
-                ? 'border-blue-600'
-                : 'border-gray-200 hover:border-gray-400'
-              }`}
+  ${imagenSeleccionada.id === imagen.id
+    ? 'border-blue-600'
+    : 'border-transparent hover:border-gray-400'
+  }`}
           >
             <img
               src={imagen.src}
