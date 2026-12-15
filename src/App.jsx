@@ -1,17 +1,34 @@
 import Header from './components/Header'
 import Gallery from './components/Gallery'
-
+import ProductInfo from './components/ProductInfo'
+import Specs from './components/Specs'
+import Reviews from './components/Reviews'
 
 function App() {
   return (
     <>
       <Header />
-      <Gallery />
 
-      <main className="min-h-screen bg-slate-950 text-white flex items-center justify-center">
-        <h1 className="text-4xl font-bold">
-          AURA PRO Wireless
-        </h1>
+      <main className="min-h-screen bg-slate-950 p-6 md:p-10">
+        <div className="max-w-7xl mx-auto">
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
+            <Gallery />
+
+            <div className="bg-white rounded-2xl p-8">
+              <ProductInfo />
+            </div>
+          </div>
+
+          <div className="mt-12">
+            <Specs />
+          </div>
+
+          <div className="mt-12">
+            <Reviews />
+          </div>
+
+        </div>
       </main>
     </>
   )
